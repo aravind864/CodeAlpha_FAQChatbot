@@ -1,0 +1,51 @@
+User: What time are you open?
+Bot:  Our support team is available Monday to Saturday, 9 AM to 7 PM. We are closed on Sundays and public holidays.
+      (matched phrasing: "What time do you open and close?" | similarity: 0.75)
+
+User: I forgot my password, how do I get a new one?
+Bot:  Go to the login page, click 'Forgot Password', and enter your registered email. You'll receive a link to reset your password within a few minutes.
+      (matched phrasing: "I forgot my password" | similarity: 0.84)
+
+User: Where is my package?
+Bot:  You can track your order from the 'My Orders' section in your account, or using the tracking link sent to your email after dispatch.
+      (matched phrasing: "Where is my package?" | similarity: 1.00)
+
+User: Can I get my money back if I don't like the product?
+Bot:  Items can be returned within 7 days of delivery, provided they are unused and in original packaging. Refunds are processed within 5-7 business days.
+      (matched phrasing: "Can I get my money back if I don't like the product?" | similarity: 1.00)
+
+User: What cards can I pay with?
+Bot:  We accept credit/debit cards, UPI, net banking, and popular digital wallets. Cash on delivery is available in select locations.
+      (matched phrasing: "What cards can I pay with?" | similarity: 1.00)
+
+User: Tell me a joke
+Bot:  I'm sorry, I don't have an answer for that yet. Could you rephrase, or contact our support team directly?
+      (no confident match | similarity: 0.00)
+
+User: is cash on delivery available
+Bot:  Standard delivery takes 3-5 business days domestically. Express delivery options are available at checkout for 1-2 day delivery.
+      (matched phrasing: "Is cash on delivery available?" | similarity: 1.00)
+
+User: how to make an account
+Bot:  Click 'Sign Up' on the top right of the homepage, enter your email and create a password, then verify your email to activate your account.
+      (matched phrasing: "How to make an account?" | similarity: 1.00)
+
+User: my product arrived broken what now
+Bot:  Most products come with a manufacturer warranty ranging from 6 months to 2 years. Please raise a return/replacement request within 48 hours of delivery, along with photos, for damaged items.
+      (matched phrasing: "My product arrived broken, what now?" | similarity: 1.00)
+
+User: do you ship outside the country
+Bot:  Yes, we ship to over 40 countries. International shipping costs and delivery times vary by location and are shown at checkout.
+      (matched phrasing: "Do you ship outside the country?" | similarity: 1.00)
+
+User: what's your refund process
+Bot:  Items can be returned within 7 days of delivery, provided they are unused and in original packaging. Refunds are processed within 5-7 business days.
+      (matched phrasing: "How do refunds work?" | similarity: 0.59)
+
+User: is it safe to use my credit card on your site
+Bot:  Yes, all payments are processed through encrypted, PCI-DSS compliant payment gateways. We never store your card details on our servers.
+      (matched phrasing: "Is it safe to enter my card details?" | similarity: 0.53)
+
+User: I want to register a new account
+Bot:  Click 'Sign Up' on the top right of the homepage, enter your email and create a password, then verify your email to activate your account.
+      (matched phrasing: "I want to register a new account" | similarity: 1.00)

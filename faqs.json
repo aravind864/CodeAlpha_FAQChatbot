@@ -1,0 +1,74 @@
+[
+  {
+    "patterns": ["What are your business hours?", "When are you open?", "What time do you open and close?", "Are you open on weekends?", "What is your working schedule?"],
+    "answer": "Our support team is available Monday to Saturday, 9 AM to 7 PM. We are closed on Sundays and public holidays."
+  },
+  {
+    "patterns": ["How do I reset my password?", "I forgot my password", "How can I change my password if I forgot it?", "Need help recovering my account password", "Password reset link not working"],
+    "answer": "Go to the login page, click 'Forgot Password', and enter your registered email. You'll receive a link to reset your password within a few minutes."
+  },
+  {
+    "patterns": ["How can I track my order?", "Where is my package?", "Where is my order right now?", "How do I check my delivery status?", "Track my shipment"],
+    "answer": "You can track your order from the 'My Orders' section in your account, or using the tracking link sent to your email after dispatch."
+  },
+  {
+    "patterns": ["What is your return policy?", "Can I return a product?", "How do refunds work?", "Can I get my money back if I don't like the product?", "I want to return an item"],
+    "answer": "Items can be returned within 7 days of delivery, provided they are unused and in original packaging. Refunds are processed within 5-7 business days."
+  },
+  {
+    "patterns": ["How do I cancel my order?", "Can I cancel an order after placing it?", "I want to cancel my purchase", "Cancel order before shipping"],
+    "answer": "You can cancel your order from 'My Orders' before it is shipped. Once shipped, you'll need to use the return process instead."
+  },
+  {
+    "patterns": ["Do you offer international shipping?", "Do you ship outside the country?", "Can you deliver to other countries?", "Do you deliver internationally?"],
+    "answer": "Yes, we ship to over 40 countries. International shipping costs and delivery times vary by location and are shown at checkout."
+  },
+  {
+    "patterns": ["How long does delivery take?", "When will my order arrive?", "What is the delivery time?", "Is cash on delivery available?", "Do you have express delivery?"],
+    "answer": "Standard delivery takes 3-5 business days domestically. Express delivery options are available at checkout for 1-2 day delivery."
+  },
+  {
+    "patterns": ["What payment methods do you accept?", "What cards can I pay with?", "Can I pay with UPI?", "Do you accept cash on delivery as payment?", "How can I pay for my order?"],
+    "answer": "We accept credit/debit cards, UPI, net banking, and popular digital wallets. Cash on delivery is available in select locations."
+  },
+  {
+    "patterns": ["How do I contact customer support?", "How can I reach customer service?", "Is there a helpline number?", "How do I talk to a human agent?"],
+    "answer": "You can reach us via the live chat on our website, email at support@example.com, or call our helpline during business hours."
+  },
+  {
+    "patterns": ["Is my payment information secure?", "Is it safe to enter my card details?", "How secure is checkout?", "Do you store my card details?"],
+    "answer": "Yes, all payments are processed through encrypted, PCI-DSS compliant payment gateways. We never store your card details on our servers."
+  },
+  {
+    "patterns": ["How do I create an account?", "How to make an account?", "How do I sign up?", "I want to register a new account"],
+    "answer": "Click 'Sign Up' on the top right of the homepage, enter your email and create a password, then verify your email to activate your account."
+  },
+  {
+    "patterns": ["Can I change my shipping address after placing an order?", "I entered the wrong delivery address", "How do I update my shipping address?", "Can I edit the address after checkout?"],
+    "answer": "You can update the shipping address within 1 hour of placing the order, as long as it hasn't been processed for shipping yet. Contact support immediately for help."
+  },
+  {
+    "patterns": ["Do you offer a warranty on products?", "My product arrived broken, what now?", "Is there a warranty if the item breaks?", "What if the product is damaged on arrival?"],
+    "answer": "Most products come with a manufacturer warranty ranging from 6 months to 2 years. Please raise a return/replacement request within 48 hours of delivery, along with photos, for damaged items."
+  },
+  {
+    "patterns": ["How do I apply a discount or coupon code?", "Where do I enter my promo code?", "Do you have any active coupons?", "How can I get a discount on my order?"],
+    "answer": "Enter your coupon code in the 'Promo Code' field at checkout before making payment. The discount will be applied automatically if valid."
+  },
+  {
+    "patterns": ["Why was my order cancelled automatically?", "My order got cancelled by itself", "Why did the system cancel my purchase?"],
+    "answer": "Orders are sometimes auto-cancelled due to payment failure, stock unavailability, or incorrect address details. You will receive an email explaining the reason."
+  },
+  {
+    "patterns": ["Do you have a mobile app?", "Is there an app I can download?", "Can I shop from my phone using an app?"],
+    "answer": "Yes, our mobile app is available on both the Google Play Store and the Apple App Store, offering the same features as the website."
+  },
+  {
+    "patterns": ["Can I get an invoice for my order?", "How do I download my bill?", "I need a receipt for my purchase"],
+    "answer": "Yes, an invoice is automatically generated and can be downloaded from the order details page or sent to your email after delivery."
+  },
+  {
+    "patterns": ["Is there a loyalty or rewards program?", "Do I earn points on purchases?", "How does the rewards program work?"],
+    "answer": "Yes, you earn reward points on every purchase which can be redeemed for discounts on future orders. Check the 'Rewards' tab in your account."
+  }
+]
